@@ -1,0 +1,8 @@
+email,label
+"Dear user, your account has been suspended. Click http://verify-login.com to restore access.",Phishing
+"Congratulations! You won a free iPhone. Claim now at http://freegift.com",Phishing
+"Update your banking details immediately to avoid account closure.",Phishing
+"Meeting scheduled tomorrow at 10 AM. Please find the attached agenda.",Safe
+"Your Amazon order has been shipped successfully.",Safe
+"Happy Birthday! Wishing you a wonderful year ahead.",Safe
+"Invoice attached for your recent purchase.",Safe
